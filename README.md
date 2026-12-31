@@ -1,6 +1,6 @@
 [![Matthew Cicco — Data modeling, BI and systems integration](github-banner.png)](https://cloud-data92.github.io/Portfolio/)
 
-[Explore the Scenario Lab](https://cloud-data92.github.io/Portfolio/#lab) · [Tableau Public](https://public.tableau.com/app/profile/matthew.cicco/vizzes) · [Services](https://cloud-data92.github.io/Portfolio/#services) · [LinkedIn](https://www.linkedin.com/in/matthew-cicco/)
+[Portfolio](https://cloud-data92.github.io/Portfolio/) · [Scenario Lab](https://cloud-data92.github.io/Portfolio/#lab) · [Tableau dashboards](https://cloud-data92.github.io/Portfolio/#archive) · [Services](https://cloud-data92.github.io/Portfolio/#services) · [LinkedIn](https://www.linkedin.com/in/matthew-cicco/)
 
 ## I trace reporting problems back to the records that caused them.
 
@@ -12,17 +12,13 @@ I’ve worked with SQL professionally for nearly seven years, building reporting
 - [Which status should a customer see?](https://cloud-data92.github.io/Portfolio/lab/?case=webhook) Replay a dispatch after proof of delivery.
 - [Where will service fall short?](https://cloud-data92.github.io/Portfolio/lab/?case=capacity) Test a demand spike against local supply.
 
-[Follow a late warehouse batch](https://cloud-data92.github.io/Portfolio/lab/?case=warehouse) from a failed load through recovery. The [source and tests](https://github.com/Cloud-Data92/Portfolio) run locally. All demonstrations use synthetic data. DuckDB, dbt and the unexecuted Snowflake port are personal projects.
+[Follow a late warehouse batch](https://cloud-data92.github.io/Portfolio/lab/?case=warehouse) from a failed load through recovery. The SQL and tests run locally. All demonstrations use synthetic data. DuckDB, dbt and the unexecuted Snowflake port are personal projects.
 
-## Original projects
+## Live Tableau dashboards
 
-- [Pipeline health](https://github.com/Cloud-Data92/Portfolio/tree/main/pipeline-health): whether a batch that balances can still be wrong (SQL, Python, Tableau)
-- [Delivery status](https://github.com/Cloud-Data92/Portfolio/tree/main/delivery-status): what happens when the last scan is wrong (BigQuery SQL, Python)
-- [Contribution margin](https://github.com/Cloud-Data92/Portfolio/tree/main/contribution-margin): which growth paid for itself (dbt, SQL, Python, Tableau)
-- [Commerce margin](https://github.com/Cloud-Data92/Portfolio/tree/main/commerce-margin): what sales growth cost in margin (Tableau, SQL, Python)
-- [Trade log and market data bot](https://github.com/Cloud-Data92/Portfolio/tree/main/trade-log): one trusted row per position from a trading bot's raw log (BigQuery SQL, Python)
-- [Delivery map](https://github.com/Cloud-Data92/Portfolio/tree/main/delivery-map): which carrier and area to check first (Tableau)
+- [Pipeline health](https://public.tableau.com/app/profile/matthew.cicco/viz/Pipelinehealth/Pipelinehealth) · Trace the mismatched records in a balanced load.
+- [Contribution margin](https://public.tableau.com/app/profile/matthew.cicco/viz/Contributionmargin_17986000727950/Contributionmargin) · Follow Q4 sales through fees and fulfillment.
+- [E-commerce performance](https://public.tableau.com/app/profile/matthew.cicco/viz/E-commerceperformance_17985954725420/E-commerceperformance) · Compare margin by product and channel.
+- [Last-mile delivery](https://public.tableau.com/app/profile/matthew.cicco/viz/Last-miledelivery/Last-miledelivery) · Compare carriers or explore the [community heat map](https://public.tableau.com/app/profile/matthew.cicco/viz/Last-miledelivery/Communityheatmap).
 
-All projects use synthetic data.
-
-[Portfolio site](https://cloud-data92.github.io/Portfolio/) · [Tableau Public](https://public.tableau.com/app/profile/matthew.cicco/vizzes) · [LinkedIn](https://www.linkedin.com/in/matthew-cicco/) · [Services on Contra](https://contra.com/matthew_cicco_mxlifhdf)
+[Portfolio](https://cloud-data92.github.io/Portfolio/) · [Services on Contra](https://contra.com/matthew_cicco_mxlifhdf) · [LinkedIn](https://www.linkedin.com/in/matthew-cicco/)

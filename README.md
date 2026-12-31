@@ -14,6 +14,10 @@ I’ve worked with SQL professionally for nearly seven years, building reporting
 
 [Follow a late warehouse batch](https://cloud-data92.github.io/Portfolio/lab/?case=warehouse) from a failed load through recovery. The SQL and tests run locally. All demonstrations use synthetic data. DuckDB, dbt and the unexecuted Snowflake port are personal projects.
 
+## [Event Pipelines & Cloud Operations](https://cloud-data92.github.io/Portfolio/lab/events.html)
+
+I deployed a personal Python event service to AWS EC2 on Ubuntu and checked API health after restarts. In this separate offline demo, follow fictional API and RSS bulletins through normalization, SQLite persistence and dry-run alert routing.
+
 ## Live Tableau dashboards
 
 - [Pipeline health](https://public.tableau.com/app/profile/matthew.cicco/viz/Pipelinehealth/Pipelinehealth) · Trace the mismatched records in a balanced load.

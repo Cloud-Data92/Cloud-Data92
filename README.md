@@ -1,15 +1,20 @@
-# Matthew Cicco
+[![Matthew Cicco — Data modeling, BI and systems integration](github-banner.png)](https://cloud-data92.github.io/Portfolio/)
 
-**Data Analytics | BigQuery SQL | Data Modeling | Tableau | System Integrations**
+[Explore the Scenario Lab](https://cloud-data92.github.io/Portfolio/#lab) · [Tableau Public](https://public.tableau.com/app/profile/matthew.cicco/vizzes) · [Services](https://cloud-data92.github.io/Portfolio/#services) · [LinkedIn](https://www.linkedin.com/in/matthew-cicco/)
 
-I enjoy solving complex data and systems problems, tracing issues across upstream and downstream processes, and figuring out why numbers don't match.
+## I trace reporting problems back to the records that caused them.
 
-In nearly seven years at a national retailer, I worked across:
+I’ve worked with SQL professionally for nearly seven years, building reporting and validating integrations for a network handling 20+ million deliveries a year. My work spans BigQuery, SQL Server, Tableau, Looker, Excel, Splunk and API event data.
 
-- **Analytics and data modeling:** SQL models, dashboards and automated reporting for a network handling 20+ million deliveries a year
-- **System integrations:** requirements, webhook data design, source validation and platform configuration
-- **Carrier management support:** performance reporting, pilot analysis, invoice audits and billing discrepancies
-- **Capacity planning:** a nationwide approach built from historical demand and market coverage data
+## Three investigations to try
+
+- [Can a balanced batch still be wrong?](https://cloud-data92.github.io/Portfolio/lab/?case=pipeline) Compare row counts with the actual event IDs.
+- [Which status should a customer see?](https://cloud-data92.github.io/Portfolio/lab/?case=webhook) Replay a dispatch after proof of delivery.
+- [Where will service fall short?](https://cloud-data92.github.io/Portfolio/lab/?case=capacity) Test a demand spike against local supply.
+
+[Follow a late warehouse batch](https://cloud-data92.github.io/Portfolio/lab/?case=warehouse) from a failed load through recovery. The [source and tests](https://github.com/Cloud-Data92/Portfolio) run locally. All demonstrations use synthetic data. DuckDB, dbt and the unexecuted Snowflake port are personal projects.
+
+## Original projects
 
 - [Pipeline health](https://github.com/Cloud-Data92/Portfolio/tree/main/pipeline-health): whether a batch that balances can still be wrong (SQL, Python, Tableau)
 - [Delivery status](https://github.com/Cloud-Data92/Portfolio/tree/main/delivery-status): what happens when the last scan is wrong (BigQuery SQL, Python)

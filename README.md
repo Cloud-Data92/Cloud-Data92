@@ -1,31 +1,21 @@
-[![Matthew Cicco — Data modeling, BI and systems integration](github-banner.png)](https://matthewcicco.com/)
+# Hi, I'm Matthew.
 
-# Matthew Cicco · Data modeling and systems integration
+I'm a data analyst. I spent nearly seven years working on delivery data at a national retailer, starting as a contractor and leaving as a logistics manager.
 
-[Portfolio](https://matthewcicco.com/) · [Technical index](https://cloud-data92.github.io/Portfolio/) · [Source and tests](https://github.com/Cloud-Data92/Portfolio) · [LinkedIn](https://www.linkedin.com/in/matthew-cicco/)
+I work mostly in SQL, BigQuery and Tableau. Outside work, I build things to find out how they work.
 
-I use SQL, BigQuery and Tableau to model data, check integrations and trace reporting errors. I spent nearly seven years at a national retailer, where I supported a network handling 20M+ deliveries a year.
+## How I solve problems
 
-## Interactive case studies
+When two reports disagree, I pick one record and follow it from the source to the dashboard until I find where it changed.
 
-- [Billing reconciliation](https://matthewcicco.com/lab/?case=billing) compares invoice charges with the rates effective on the service date.
-- [Capacity planning](https://matthewcicco.com/lab/?case=capacity) shows where local demand exceeds available slots.
-- [Risk signals](https://matthewcicco.com/lab/?case=risk) shows how identity matching changes a human review queue.
-- [Webhook integration](https://matthewcicco.com/lab/?case=webhook) compares event time with arrival time.
+That's how I found six months of incorrect delivery charges. I matched invoices to delivery records, and the company recovered about $500K in a one-time adjustment.
 
-All demos use synthetic data. [Trace an event](https://matthewcicco.com/#batch) or [replay a warehouse recovery](https://matthewcicco.com/lab/?case=warehouse). DuckDB, dbt and the unexecuted Snowflake port are personal projects.
+## Things I've built
 
-## [Market data event service](https://matthewcicco.com/#project-demos)
+- **[PolyBot](https://matthewcicco.com/#polybot)** — I built a bot for Polymarket that could copy traders or estimate its own odds. The bot is offline. The walkthrough uses simulated rounds.
+- **[News monitor](https://matthewcicco.com/#news)** — Inspired by World Monitor, I scheduled breaking-news checks every 15 minutes and formatted alerts for Discord.
+- **[Flight map](https://matthewcicco.com/#aircraft)** — I plotted aircraft on a map. The version on my site uses fictional civilian flights.
 
-I designed and tested a personal Python service built with AI assistance and deployed it on AWS EC2. The service is offline. The browser simulation shows how a database writer can fall behind while an API keeps responding.
+I decide what these should do, test them and work out what to fix. AI helps me write the code.
 
-## Tableau Public
-
-Five dashboards across four workbooks use independent synthetic examples.
-
-- [Pipeline health](https://public.tableau.com/app/profile/matthew.cicco/viz/Pipelinehealth/Pipelinehealth) · Trace the mismatched records in a balanced load.
-- [Contribution margin](https://public.tableau.com/app/profile/matthew.cicco/viz/Contributionmargin_17986000727950/Contributionmargin) · Follow Q4 sales through fees and fulfillment.
-- [E-commerce performance](https://public.tableau.com/app/profile/matthew.cicco/viz/E-commerceperformance_17985954725420/E-commerceperformance) · Compare margin by product and channel.
-- [Last-mile delivery](https://public.tableau.com/app/profile/matthew.cicco/viz/Last-miledelivery/Last-miledelivery) · Compare carriers or explore the [community heat map](https://public.tableau.com/app/profile/matthew.cicco/viz/Last-miledelivery/Communityheatmap).
-
-[Request my résumé privately](https://matthewcicco.com/#contact)
+[Portfolio](https://matthewcicco.com/) · [More about me](https://cloud-data92.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/matthew-cicco/) · [Tableau](https://public.tableau.com/app/profile/matthew.cicco/vizzes) · [Code](https://github.com/Cloud-Data92/Portfolio)

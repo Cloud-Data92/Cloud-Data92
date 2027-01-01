@@ -15,6 +15,6 @@ I work mostly in SQL, BigQuery and Tableau.
 
 ## Personal projects
 
-[PolyBot](https://matthewcicco.com/#polybot), [flight map](https://matthewcicco.com/#aircraft) and [news alerts](https://matthewcicco.com/#news) have simulated demos on my site. I decide what these should do, test them and work out what to fix. AI helps me write the code.
+[PolyBot](https://matthewcicco.com/#polybot), [flight map](https://matthewcicco.com/#aircraft) and [news alerts](https://matthewcicco.com/#news) have simulated demos on my site. I decide what these should do, test them and work out what to fix.
 
 [About me](https://cloud-data92.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/matthew-cicco/) · [Tableau](https://public.tableau.com/app/profile/matthew.cicco/vizzes)

@@ -1,21 +1,20 @@
-# Hi, I'm Matthew.
+# Matthew Cicco
 
-I'm a data analyst. I spent nearly seven years working on delivery data at a national retailer, starting as a contractor and leaving as a logistics manager.
+I work in data modeling and systems integration. I spent nearly seven years in final-mile delivery at a national retailer, from flatbed and box trucks to car and van.
 
-I work mostly in SQL, BigQuery and Tableau. Outside work, I build things to find out how they work.
+I work mostly in SQL, BigQuery and Tableau.
 
-## How I solve problems
+**[See my portfolio →](https://matthewcicco.com/)**
 
-When two reports disagree, I pick one record and follow it from the source to the dashboard until I find where it changed.
+## Code
 
-That's how I found six months of incorrect delivery charges. I matched invoices to delivery records, and the company recovered about $500K in a one-time adjustment.
+- **[SQL models](https://github.com/Cloud-Data92/Portfolio/tree/main/models/scenarios)**: billing, capacity, batch checks and margin, using synthetic data
+- **[Warehouse recovery](https://github.com/Cloud-Data92/Portfolio/tree/main/warehouse)**: loads a failed batch again without creating duplicates
+- **[dbt project](https://github.com/Cloud-Data92/Portfolio/tree/main/contribution-margin/dbt)**: a personal project with data tests
+- **[Tests](https://github.com/Cloud-Data92/Portfolio/tree/main/tests)** and [how to run everything locally](https://github.com/Cloud-Data92/Portfolio#run-locally)
 
-## Things I've built
+## Personal projects
 
-- **[PolyBot](https://matthewcicco.com/#polybot)** — I built a bot for Polymarket that could copy traders or estimate its own odds. The bot is offline. The walkthrough uses simulated rounds.
-- **[News monitor](https://matthewcicco.com/#news)** — Inspired by World Monitor, I scheduled breaking-news checks every 15 minutes and formatted alerts for Discord.
-- **[Flight map](https://matthewcicco.com/#aircraft)** — I plotted aircraft on a map. The version on my site uses fictional civilian flights.
+[PolyBot](https://matthewcicco.com/#polybot), [flight map](https://matthewcicco.com/#aircraft) and [news alerts](https://matthewcicco.com/#news) have simulated demos on my site. I decide what these should do, test them and work out what to fix. AI helps me write the code.
 
-I decide what these should do, test them and work out what to fix. AI helps me write the code.
-
-[Portfolio](https://matthewcicco.com/) · [More about me](https://cloud-data92.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/matthew-cicco/) · [Tableau](https://public.tableau.com/app/profile/matthew.cicco/vizzes) · [Code](https://github.com/Cloud-Data92/Portfolio)
+[About me](https://cloud-data92.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/matthew-cicco/) · [Tableau](https://public.tableau.com/app/profile/matthew.cicco/vizzes)

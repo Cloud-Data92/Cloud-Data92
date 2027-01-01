@@ -1,28 +1,31 @@
-[![Matthew Cicco — Data modeling, BI and systems integration](github-banner.png)](https://cloud-data92.github.io/Portfolio/)
+[![Matthew Cicco — Data modeling, BI and systems integration](github-banner.png)](https://matthewcicco.com/)
 
-[Portfolio](https://cloud-data92.github.io/Portfolio/) · [Scenario Lab](https://cloud-data92.github.io/Portfolio/#lab) · [Tableau dashboards](https://cloud-data92.github.io/Portfolio/#archive) · [Services](https://cloud-data92.github.io/Portfolio/#services) · [LinkedIn](https://www.linkedin.com/in/matthew-cicco/)
+# Matthew Cicco · Data modeling and systems integration
 
-## I trace reporting problems back to the records that caused them.
+[Portfolio](https://matthewcicco.com/) · [Technical index](https://cloud-data92.github.io/Portfolio/) · [Source and tests](https://github.com/Cloud-Data92/Portfolio) · [LinkedIn](https://www.linkedin.com/in/matthew-cicco/)
 
-I’ve worked with SQL professionally for nearly seven years, building reporting and validating integrations for a network handling 20+ million deliveries a year. My work spans BigQuery, SQL Server, Tableau, Looker, Excel, Splunk and API event data.
+I use SQL, BigQuery and Tableau to model data, check integrations and trace reporting errors. I spent nearly seven years at a national retailer, where I supported a network handling 20M+ deliveries a year.
 
-## Three investigations to try
+## Interactive case studies
 
-- [Can a balanced batch still be wrong?](https://cloud-data92.github.io/Portfolio/lab/?case=pipeline) Compare row counts with the actual event IDs.
-- [Which status should a customer see?](https://cloud-data92.github.io/Portfolio/lab/?case=webhook) Replay a dispatch after proof of delivery.
-- [Where will service fall short?](https://cloud-data92.github.io/Portfolio/lab/?case=capacity) Test a demand spike against local supply.
+- [Billing reconciliation](https://matthewcicco.com/lab/?case=billing) compares invoice charges with the rates effective on the service date.
+- [Capacity planning](https://matthewcicco.com/lab/?case=capacity) shows where local demand exceeds available slots.
+- [Risk signals](https://matthewcicco.com/lab/?case=risk) shows how identity matching changes a human review queue.
+- [Webhook integration](https://matthewcicco.com/lab/?case=webhook) compares event time with arrival time.
 
-[Follow a late warehouse batch](https://cloud-data92.github.io/Portfolio/lab/?case=warehouse) from a failed load through recovery. The SQL and tests run locally. All demonstrations use synthetic data. DuckDB, dbt and the unexecuted Snowflake port are personal projects.
+All demos use synthetic data. [Trace an event](https://matthewcicco.com/#batch) or [replay a warehouse recovery](https://matthewcicco.com/lab/?case=warehouse). DuckDB, dbt and the unexecuted Snowflake port are personal projects.
 
-## [Event Pipelines & Cloud Operations](https://cloud-data92.github.io/Portfolio/lab/events.html)
+## [Market data event service](https://matthewcicco.com/#project-demos)
 
-I deployed a personal Python event service to AWS EC2 on Ubuntu and checked API health after restarts. In this separate offline demo, follow fictional API and RSS bulletins through normalization, SQLite persistence and dry-run alert routing.
+I designed and tested a personal Python service built with AI assistance and deployed it on AWS EC2. The service is offline. The browser simulation shows how a database writer can fall behind while an API keeps responding.
 
-## Live Tableau dashboards
+## Tableau Public
+
+Five dashboards across four workbooks use independent synthetic examples.
 
 - [Pipeline health](https://public.tableau.com/app/profile/matthew.cicco/viz/Pipelinehealth/Pipelinehealth) · Trace the mismatched records in a balanced load.
 - [Contribution margin](https://public.tableau.com/app/profile/matthew.cicco/viz/Contributionmargin_17986000727950/Contributionmargin) · Follow Q4 sales through fees and fulfillment.
 - [E-commerce performance](https://public.tableau.com/app/profile/matthew.cicco/viz/E-commerceperformance_17985954725420/E-commerceperformance) · Compare margin by product and channel.
 - [Last-mile delivery](https://public.tableau.com/app/profile/matthew.cicco/viz/Last-miledelivery/Last-miledelivery) · Compare carriers or explore the [community heat map](https://public.tableau.com/app/profile/matthew.cicco/viz/Last-miledelivery/Communityheatmap).
 
-[Portfolio](https://cloud-data92.github.io/Portfolio/) · [Services on Contra](https://contra.com/matthew_cicco_mxlifhdf) · [LinkedIn](https://www.linkedin.com/in/matthew-cicco/)
+[Request my résumé privately](https://matthewcicco.com/#contact)
